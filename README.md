@@ -1,6 +1,12 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started Ulalal
+## VibeForge 1.0 -- 12 hrs Vibe coding Hackathon
+This is a Complete Full stack monorepo
+
+Website url = 
+https://vibeforge-1-0.tech/ <br>
+https://vibe-forge-1-0.vercel.app/
+
 
 First, run the development server:
 
